@@ -16,14 +16,14 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
   * **Configurations**   
     *  [Slave matrix](#slave-matrix)
     *  [Builder matrix](#builder-matrix)
-    *  [Additional notes]()
+    *  [Additional notes](#additional-notes)
 
   * **Operations**
     *  [The ABINIT waterfall on the ETSF test farm](https://buildbot.abinit.org/waterfall?reload=100)
     *  [Nightly builds Status](https://bbportal.abinit.org/#/status) (restricted access)
 
 ## Particulars
-  * [Particulars of the use of buildbot]() in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm).
+  * [Particulars of the use of buildbot](#particulars-of-the-use-of-buildbot-for-abinit) in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm).
   * [How to add a new test](https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-test-in-the-test-suite)
 
 ***
@@ -140,3 +140,15 @@ Also, some bots provide unique services :
 
 
 ***
+
+# Particulars of the use of buildbot for ABINIT
+
+***
+
+# Additional notes
+
+Sometimes, during transition periods, the file **config/specs/testfarm.conf** is automatically replaced by the file with the same name, present on the gitlab machine, with path
+
+**/home/buildbot/WorkSpace/abinit/Buildmaster/buildbot_slave/testfarm.conf**
+
+When this is the case, there is a buildbot step entitled “downloading to…”
