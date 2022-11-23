@@ -135,7 +135,8 @@ Also, some bots provide unique services :
  | :::      | :::             | ubu_intel_16.0_mpich       | yes            | intel-16.0            | mpich-3.2     | mkl 11.3                 | ABPW        |                                                                                    |
  | :::      | :::             | ubu_intel_16.0_openmp      | yes            | intel-16.0            |               | mkl 11.3                 | A           | OpenMP / dfti                                                                      |
 
-*Caption for external fallbacks : A= AtomPAW, B= BigDFT, P= PSML+XMLF90, W= Wannier90 * Mandatory fallbacks : linalg, netCDF-C/netCDF-Fortran with HDF5 support and libXC
+* Caption for external fallbacks : A= AtomPAW, B= BigDFT, P= PSML+XMLF90, W= Wannier90  
+* Mandatory fallbacks : linalg, netCDF-C/netCDF-Fortran with HDF5 support and libXC
 
 
 ***
