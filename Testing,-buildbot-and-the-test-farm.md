@@ -202,17 +202,18 @@ and use
 
  3.  Now, you need to access other machines of the testfarm, use the supplementary step
 
->     <b>ssh `<name_of_the_machine>` </b>
+>     >ssh `<name_of_the_machine>`
 >
->      where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. **ssh alps**
+>      where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. <b>ssh alps</b>
 >
 >      The first part of the name of the bot is the name_of_the_machine.
 
  4.   **cd ABINIT**
  5.   **cd**  to the directory for the particular builder that you want to debug (the machine might support more than one builder) ( ex: cd alps_gnu_9.3_openmpi )
  6.   **cd**  to the directory for the particular branch that you want to debug (the one bearing your name)  ( ex : cd trunk_develop )
- 7.   Use the command "module load NAME_OF_BUILDER" to select the compiler that you want to use (type "module avail" to see the list of options). ..
-Try to solve your problem ... ! You can modify the files, recompile, etc ...
+ 7.   *Use the command "module load NAME_OF_BUILDER" to select the compiler that you want to use (type "module avail" to see the list of options)  
+Try to solve your problemi... !  
+You can modify the files, recompile, etc ...  
  8.   The slave can handle usual git commands. So you might make modifications, commit and push to your branch. Of course, after commit and push, it is also advised to test your modifications on your own machine, before using again the test farm, although this is no mandatory.
 
 
