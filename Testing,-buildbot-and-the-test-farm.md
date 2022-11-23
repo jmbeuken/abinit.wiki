@@ -203,7 +203,7 @@ and use
  3.  Now, you need to access other machines of the testfarm, use the supplementary step
 
 >      ssh `<name_of_the_machine>`
->
+
      where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. ssh alps  
 The first part of the name of the bot is the name_of_the_machine.
 
