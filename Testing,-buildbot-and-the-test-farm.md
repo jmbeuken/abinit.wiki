@@ -32,7 +32,7 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
 # Slave matrix
 
-The current reference slave is "alps", with reference [Builder matrix](builder) "alps_gnu_9.3_openmpi".
+The current reference slave is "alps", with reference [Builder matrix](builderi-matrix) "alps_gnu_9.3_openmpi".
 
  | Name  | CPU/GPU | #cores THD | freq(Ghz) RAM(Gb) | OS | compilers | MPI | MATH | misc | purchase | S/N | Name |
  | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -56,7 +56,7 @@ The current reference slave is "alps", with reference [Builder matrix](builder) 
 
 ## The reference builder
 
-The current reference [Slave matrix](slaves) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".  
+The current reference [Slave matrix](slave-matrix) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".  
 
 In order to understand the rationale behind the set of the different builders let's first detail this reference builder LPR.  
 
