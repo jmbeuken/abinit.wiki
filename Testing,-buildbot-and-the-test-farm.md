@@ -181,8 +181,7 @@ In order to correct the test in the "22. abirules" or "23. buildsys" series exec
 If you have git branches, you are entitled to have interactive access to each of the slaves. Moreover, you can login as "buildbot" user, and place yourself as if you were the one who just made the run reported in the mail that you received. Hence, you are directly placed in an environment ready to debug.
  
 
- 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is ~/.ssh/id_rsa_abinit ) : 
-
+ 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is ~/.ssh/id_rsa_abinit ) :  
 create a new section in ~/.ssh/config
 
 >     Host abifarm
@@ -211,9 +210,8 @@ and use
  4.   **cd ABINIT**
  5.   **cd**  to the directory for the particular builder that you want to debug (the machine might support more than one builder) ( ex: cd alps_gnu_9.3_openmpi )
  6.   **cd**  to the directory for the particular branch that you want to debug (the one bearing your name)  ( ex : cd trunk_develop )
- 7.   *Use the command "module load NAME_OF_BUILDER" to select the compiler that you want to use (type "module avail" to see the list of options)  
-Try to solve your problemi... !  
-You can modify the files, recompile, etc ...  
+ 7.   Use the command "module load NAME_OF_BUILDER" to select the compiler that you want to use (type "module avail" to see the list of options)  
+Try to solve your problem... !  You can modify the files, recompile, etc ...  
  8.   The slave can handle usual git commands. So you might make modifications, commit and push to your branch. Of course, after commit and push, it is also advised to test your modifications on your own machine, before using again the test farm, although this is no mandatory.
 
 
