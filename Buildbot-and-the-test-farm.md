@@ -29,7 +29,7 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
 ***
 
-# Buildbot slave matrix
+# Slave matrix
 
 The current reference slave is "alps", with reference [Builder matrix](builder) "alps_gnu_9.3_openmpi".
 
@@ -52,7 +52,7 @@ The current reference slave is "alps", with reference [Builder matrix](builder) 
 
 ***
 
-# Buildbot builder matrix
+# Builder matrix
 
 ## The reference builder
 
@@ -83,6 +83,7 @@ This reference builder is not doing everything :
 *  GW is not tested in single precision
 
 *  BigDFT tests are not executed (for the time being)
+
 ## The other builders
 
 Each one of the other builders departs from the reference, in order to test the portability of the build system and automatic tests.
@@ -106,7 +107,7 @@ Also, some bots provide unique services :
 
 *  higgs_gnu_7.5_cov and ubu_intel_16.0_mpich test the BigDFT library.
 
-# Matrix of builders
+## Matrix of builders
 
 
  | slave    | #nightly builds | builder                    | nightly?       | compilo               | MPI           | linalg                   | Libs Tested | departure from ref                                                                 |
