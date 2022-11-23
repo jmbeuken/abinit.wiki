@@ -190,7 +190,6 @@ create a new section in ~/.ssh/config
 >         Port XXXX
 >         User USERNAME
 >         IdentityFile ~/.ssh/id_rsa_abinit
-> 
 
 and use 
 
@@ -199,10 +198,12 @@ and use
 
  2.   To take the hand over buildbot, execute :
   
- **sudo su - buildbot**  
+>     **sudo su - buildbot**  
 
  3.  Now, you need to access other machines of the testfarm, use the supplementary step
- **ssh `<name_of_the_machine>` 
+
+>     **ssh `<name_of_the_machine>` <br />
+
 where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. **ssh alps**
  The first part of the name of the bot is the name_of_the_machine.
  4.   **cd ABINIT**
