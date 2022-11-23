@@ -230,11 +230,11 @@ We aim that the test suite covers all the functionalities of ABINIT.
 
 ABINIT is built with special options such that every function that is exercised (executed) in the program(s) is mapped back to the function points in the source code.
 
-A .gcno file is generated when the source file is compiled with the GCC *-ftest-coverage* option. It contains information to reconstruct the basic block graphs and assign source line numbers to blocks. [https://gcc.gnu.org/onlinedocs/gcc-4.2.4/gcc/index.html#toc_Gcov](http://gcc.gnu.org/onlinedocs/gcc-4.2.4/gcc/index.html#toc_Gcov)
+A .gcno file is generated when the source file is compiled with the GCC *-ftest-coverage* option. It contains information to reconstruct the basic block graphs and assign source line numbers to blocks [[Gcov](http://gcc.gnu.org/onlinedocs/gcc-4.2.4/gcc/index.html#toc_Gcov)].
 
-A .gcda file is generated when a program containing object files built with the GCC *-fprofile-arcs* option is executed. A separate .gcda file is created for each object file compiled with this option. It contains arc transition counts, and some summary information[ [2](developers/coverage#cov) ].
+A .gcda file is generated when a program containing object files built with the GCC *-fprofile-arcs* option is executed. A separate .gcda file is created for each object file compiled with this option. It contains arc transition counts, and some summary information [[gcov](https://gcc.gnu.org/onlinedocs/gcc-4.2.4/gcc/index.html#toc_Gcov)].
 
-We use lcov to analyze the .gcda files for generating a html report ([lcov](https://ltp.sourceforge.net/coverage/lcov.php)).
+We use lcov to analyze the .gcda files for generating a html report [[lcov](https://ltp.sourceforge.net/coverage/lcov.php)].
 
 ## How to trigger a coverage report?
 
