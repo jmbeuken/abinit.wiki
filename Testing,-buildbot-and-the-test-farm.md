@@ -167,11 +167,17 @@ In order to correct the test in the other series, use "12.5 All Results" hyperli
 
 The links "12.1 stdio" and "12.3 testsbot" are not very often used in the debugging process by standard users, but more by the maintainers.
 
-> # 12.1 stdio     = the stdout of buildbot (Usually NOT useful for debugging)
+> 12.1 stdio     = the stdout of buildbot (Usually NOT useful for debugging)
 > 12.2 xreport   = detailed output of execution
 > 12.3 testbot   = output of the configuration use to drive // tests (Usually NOT useful for debugging)
 > 12.4 summary   = a short table, summarizing the status (succeeded, passed, failed) of the tests, per directory
 > 12.5 All Results = all results grouped by number of "cpu" (np= 1,2,4,10,...).
+
+    > 12.1 stdio     = the stdout of buildbot (Usually NOT useful for debugging)
+    > 12.2 xreport   = detailed output of execution
+    > 12.3 testbot   = output of the configuration use to drive // tests (Usually NOT useful for debugging)
+    > 12.4 summary   = a short table, summarizing the status (succeeded, passed, failed) of the tests, per directory
+    > 12.5 All Results = all results grouped by number of "cpu" (np= 1,2,4,10,...).
 
 In order to correct the test in the "22. abirules" or "23. buildsys" series executed with abiref_gnu_5.3_debug, the "diff" hyperlink will likely be the most useful for you to correct your source code. Perhaps you will need also to complete the information from  "22.4 log" by a look to the "20.2 make" hyperlink. Do not hesitate to contact Xavier Gonze to find some reasonably elegant way to get rid of the "unused variable" or "unused arguments" problems in delicate cases.
 
@@ -181,14 +187,22 @@ In order to correct the test in the "22. abirules" or "23. buildsys" series exec
 If you have git branches, you are entitled to have interactive access to each of the slaves. Moreover, you can login as "buildbot" user, and place yourself as if you were the one who just made the run reported in the mail that you received. Hence, you are directly placed in an environment ready to debug.
  
 
- 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is ~/.ssh/id_rsa_abinit ) : \\ create a new section in ~/.ssh/config \\
- `Host abifarm
-     Hostname hall.abinit.org
-     Port XXXX
-     User USERNAME
-     IdentityFile ~/.ssh/id_rsa_abinit
- ` and use 
+ 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is ~/.ssh/id_rsa_abinit ) : 
+
+create a new section in ~/.ssh/config
+
+>Host abifarm
+>     Hostname hall.abinit.org
+>     Port XXXX
+>     User USERNAME
+>     IdentityFile ~/.ssh/id_rsa_abinit
+> 
+
+and use 
+
 `ssh abifarm`
+
+
  2.   To take the hand over buildbot, execute :
   
  **sudo su - buildbot**  
