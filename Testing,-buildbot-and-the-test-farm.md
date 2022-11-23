@@ -32,7 +32,7 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
 # Slave matrix
 
-The current reference slave is "alps", with reference [Builder matrix](builderi-matrix) "alps_gnu_9.3_openmpi".
+The current reference slave is "alps", with reference [Builder matrix](#builder-matrix) "alps_gnu_9.3_openmpi".
 
  | Name  | CPU/GPU | #cores THD | freq(Ghz) RAM(Gb) | OS | compilers | MPI | MATH | misc | purchase | S/N | Name |
  | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -56,7 +56,7 @@ The current reference slave is "alps", with reference [Builder matrix](builderi-
 
 ## The reference builder
 
-The current reference [Slave matrix](slave-matrix) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".  
+The current reference [Slave matrix](#slave-matrix) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".  
 
 In order to understand the rationale behind the set of the different builders let's first detail this reference builder LPR.  
 
@@ -130,7 +130,7 @@ Also, some bots provide unique services :
  | :::      | :::             | higgs_gnu_7.5_cov          | odonly         | gnu-7.5               | mpich-3.2     | mkl 2019                 | ABPW        | coverage analysis enable-netcdf-default                                          |
  | :::      | :::             | higgs_gnu_7.5_hpc          | no             | gnu-7.5               |               |                          |             | hpc tests                                                                          |
  | max2     | 1               | max2_gnu_6.5_mpich         | yes            | gnu-6.5               | mpich-3.2     | acml 6                   | APW         | enable_memory_profiling                                                            |
- | scope    | 2               | scope_gnu_10.2_paral       | ref for tparal | gnu-10.2              | mpich-3.2     | OpenBLAS                 | PW          | mpirun -np 2 if max_nprocs allows it (dynamically)   enable-netcdf-default GW_SP |
+ | scope    | 3               | scope_gnu_10.2_paral       | ref for tparal | gnu-10.2              | mpich-3.2     | OpenBLAS                 | PW          | mpirun -np 2 if max_nprocs allows it (dynamically)   enable-netcdf-default GW_SP |
  | :::      | :::             | scope_gnu_7.5_dep          | yes            | gnu-7.5               | mpich-3.2     | OpenBLAS                 | PW          | check dependency enable-netcdf-default                                           |
  | :::      | :::             | scope_gnu_10.2_s64         | no             | gnu-10.2              | mpich-3.2     | OpenBLAS                 | PW          | tutoparal with np=64                                                               |
  | ubu      | 3               | ubu_gnu_9.2_openmpi        | yes            | gnu-9.2.0             | openmpi-4.0.2 | mkl 11.2                 | APW         | check=all -fno-frontend-optimize                                                 |
