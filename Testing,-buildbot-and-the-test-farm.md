@@ -45,8 +45,7 @@ The current reference slave is "alps", with reference [Builder matrix](builder) 
  | scope    | AMD EPYC 7502    | 2x32/128| 2.5 / 96 | Ubuntu 18.04LTS | gcc7.5 ifort19.1 | openmpi-4 mpich3-3.3 | mkl 2020      | py36   | 6/20 3Yrs    | HP DL385G10 CZJ520082V | scope    |
  | ubu      | Xeon E5-2670v3   | 2x12/48 | 2.3 / 32 | Ubuntu 16.04LTS | gcc5.3/9.3 ifort15/16/17| mpich3-3.2    | mkl11.2| py37 conda    | _4/15 5Yrs_  | HP DL360 G9 CZ20230JW5 | ubu      |
 
-#cores = # of Cores (**hardware** term that describes the number of independent central processing units)
-
+#cores = # of Cores (**hardware** term that describes the number of independent central processing units)  
 #THD  = # of Threads (**software** term for the basic ordered sequence of instructions that can be passed through or processed by a single CPU core)
 
 ***
@@ -55,9 +54,9 @@ The current reference slave is "alps", with reference [Builder matrix](builder) 
 
 ## The reference builder
 
-The current reference [Slave matrix](slaves) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".
+The current reference [Slave matrix](slaves) is "alps", with reference builder "alps_gnu_9.3_openmpi (LPR)".  
 
-In order to understand the rationale behind the set of the different builders let's first detail this reference builder LPR.
+In order to understand the rationale behind the set of the different builders let's first detail this reference builder LPR.  
 
 LPR "alps_gnu_9.3_openmpi" is characterized by the following elements :
 
@@ -174,7 +173,8 @@ The links "12.1 stdio" and "12.3 testsbot" are not very often used in the debugg
     12.4 summary   = a short table, summarizing the status (succeeded, passed, failed) of the tests, per directory
     12.5 All Results = all results grouped by number of "cpu" (np= 1,2,4,10,...).
 
-In order to correct the test in the "22. abirules" or "23. buildsys" series executed with abiref_gnu_5.3_debug, the "diff" hyperlink will likely be the most useful for you to correct your source code. Perhaps you will need also to complete the information from  "22.4 log" by a look to the "20.2 make" hyperlink. Do not hesitate to contact Xavier Gonze to find some reasonably elegant way to get rid of the "unused variable" or "unused arguments" problems in delicate cases.
+In order to correct the test in the "22. abirules" or "23. buildsys" series executed with abiref_gnu_5.3_debug, the "diff" hyperlink will likely be the most useful for you to correct your source code. Perhaps you will need also to complete the information from  "22.4 log" by a look to the "20.2 make" hyperlink.  
+Do not hesitate to contact Xavier Gonze to find some reasonably elegant way to get rid of the "unused variable" or "unused arguments" problems in delicate cases.
 
 
 ##  Accessing directly some slave.
@@ -200,7 +200,7 @@ and use
   
 >     sudo su - buildbot  
 
-3.  Now, you need to access other machines of the testfarm, use the supplementary step
+ 3.  Now, you need to access other machines of the testfarm, use the supplementary step
 
 >      ssh `<name_of_the_machine>`
 
