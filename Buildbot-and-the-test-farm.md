@@ -15,7 +15,7 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
   * **Configurations**   
     *  [Slave matrix](#slave-matrix)
-    *  [Builder matrix](builder)
+    *  [Builder matrix](#builder-matrix)
     *  [Additional notes]()
 
   * **Operations**
@@ -25,7 +25,6 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 ## Particulars
   * [Particulars of the use of buildbot]() in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm).
   * [How to add a new test](https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-test-in-the-test-suite)
-
 
 ***
 
