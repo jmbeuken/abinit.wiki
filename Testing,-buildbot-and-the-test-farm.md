@@ -182,8 +182,8 @@ In order to correct the test in the "22. abirules" or "23. buildsys" series exec
 If you have git branches, you are entitled to have interactive access to each of the slaves. Moreover, you can login as "buildbot" user, and place yourself as if you were the one who just made the run reported in the mail that you received. Hence, you are directly placed in an environment ready to debug.
  
 
- 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is i**~/.ssh/id_rsa_abinit** ) :  
-create a new section in **~/.ssh/config**  
+ 1.   Login on a gateway (well, the first time, contact Jean-Michel Beuken, to allow your machine to connect to the private network - the following instruction assumes your public key is **~/.ssh/id_rsa_abinit** ) :  
+create a new section in **~/.ssh/config** :  
 
 >     Host abifarm
 >         Hostname hall.abinit.org
@@ -204,9 +204,8 @@ and use
 
 >      ssh `<name_of_the_machine>`
 >
->      where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. ssh alps
->
->      The first part of the name of the bot is the name_of_the_machine.
+     where `<name_of_the_machine>` might be alps, ubu, scope, etc. e.g. ssh alps  
+The first part of the name of the bot is the name_of_the_machine.
 
  4.   **cd ABINIT**
  5.   **cd**  to the directory for the particular builder that you want to debug (the machine might support more than one builder) ( ex: cd alps_gnu_9.3_openmpi )
