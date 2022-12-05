@@ -24,7 +24,7 @@ Buildbot is the software used to launch and analyze the automatic tests of ABINI
 
 ## Particulars
   * [Particulars of the use of buildbot](#particulars-of-the-use-of-buildbot-for-abinit) in the ABINIT environment (e.g. how to trigger the tests, how to handle failures, how to access directly the test farm).
-  * [Code Coverage](#code-coverage);
+  * [Code Coverage](#code-coverage)
   * [How to add a new test](https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-test-in-the-test-suite).
   * [How to add a new variable](https://docs.abinit.org/developers/developers_howto/#how-to-add-a-new-input-variable).
 
