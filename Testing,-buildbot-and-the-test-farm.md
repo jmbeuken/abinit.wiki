@@ -43,7 +43,6 @@ The current reference slave is "alps", with reference [Builder matrix](#builder-
  | buda2    | Xeon Silver 4110 2xK40+TitanV | 2x8 / 32 | 2.1 / 16 | CentOS 7.9 | gcc6.4/8.3 ifort14 | openmpi-3 mpich-3.1  | atlas 3.10 Magma1.5 GSL1.14 | cuda 10 py36 conda | _4/18 3Yrs_  | TDH Supermicro    | buda2    |
  | graphene | Xeon E5-2697     | 1x12/24 | 2.7 / 64  | MacOS 11.5.2  | gcc11.2  | openmpi_4.1.1 | OpenBLAS 0.3.17    | MacPorts py36      | _10/15 3Yrs_ | PowerMac CK82708T1Z9   | graphene |
  | higgs    | Xeon E5-2440     | 2x6/24  | 2.4 / 32 | Ubuntu 18.04LTS | gcc7.5 ifort19.0 | openmpi-3.1 mpich-3.2| mkl 2019      | py37 conda  | _10/17 3Yrs_ | HP DL360 G8 CZJ2511HHR | higgs    |
- | max2     | AMD Opteron 6140 | 2x8/16  | 2.6 / 16 | Slinux 6.10     | gcc5.3 gcc6.5    | mpich3 3.2    | ACML6.0| py37 conda    | 07/11 5Yrs | HP DL165 G7 CZ3126KJC1 | max2     |
  | scope    | AMD EPYC 7502    | 2x32/128| 2.5 / 96 | Ubuntu 18.04LTS | gcc7.5 ifort19.1 | openmpi-4 mpich3-3.3 | mkl 2020      | py36   | 6/20 3Yrs    | HP DL385G10 CZJ520082V | scope    |
  | ubu      | Xeon E5-2670v3   | 2x12/48 | 2.3 / 32 | Ubuntu 16.04LTS | gcc5.3/9.3 ifort15/16/17| mpich3-3.2    | mkl11.2| py37 conda    | _4/15 5Yrs_  | HP DL360 G9 CZ20230JW5 | ubu      |
 
@@ -101,7 +100,7 @@ Also, some bots provide unique services :
 
 *  bob_gnu_7.5_openmp and ubu_intel_16.0_openmp (OpenMP)
 
-*  max2_gnu_6.5_mpich (enable_memory_profiling=yes, detect memory leak)
+*  scope_gnu_12.2_mpich  (enable_memory_profiling=yes, detect memory leak)
 
 *  abiref_gnu_9.5_sdebug (for buildsys, abirules, robodoc, distchk [checking the production of the .tar.gz package], html link checker, and robodoc-html tar.gz package)...
 
@@ -129,9 +128,9 @@ Also, some bots provide unique services :
  | :::      | :::             | higgs_gnu_7.5_triqs2       | no             | gnu-7.5               | mpich-3.2     | netlib fftw3           |             | triqs 2.0.x                                                                        |
  | :::      | :::             | higgs_gnu_7.5_cov          | odonly         | gnu-7.5               | mpich-3.2     | mkl 2019                 | ABPW        | coverage analysis enable-netcdf-default                                          |
  | :::      | :::             | higgs_gnu_7.5_hpc          | no             | gnu-7.5               |               |                          |             | hpc tests                                                                          |
- | max2     | 1               | max2_gnu_6.5_mpich         | yes            | gnu-6.5               | mpich-3.2     | acml 6                   | APW         | enable_memory_profiling                                                            |
  | scope    | 3               | scope_gnu_10.2_paral       | ref for tparal | gnu-10.2              | mpich-3.2     | OpenBLAS                 | PW          | mpirun -np 2 if max_nprocs allows it (dynamically)   enable-netcdf-default GW_SP |
  | :::      | :::             | scope_gnu_7.5_dep          | yes            | gnu-7.5               | mpich-3.2     | OpenBLAS                 | PW          | check dependency enable-netcdf-default                                           |
+ | :::     | :::               | scope_gnu_12.2_mpich         | yes            | gnu-12.2               | mpich-4.0.3     | OpenBLAS                   | APW         | enable_memory_profiling                                                            |
  | :::      | :::             | scope_gnu_10.2_s64         | no             | gnu-10.2              | mpich-3.2     | OpenBLAS                 | PW          | tutoparal with np=64                                                               |
  | ubu      | 3               | ubu_gnu_9.2_openmpi        | yes            | gnu-9.2.0             | openmpi-4.0.2 | mkl 11.2                 | APW         | check=all -fno-frontend-optimize                                                 |
  | :::      | :::             | ubu_intel_16.0_mpich       | yes            | intel-16.0            | mpich-3.2     | mkl 11.3                 | ABPW        |                                                                                    |
