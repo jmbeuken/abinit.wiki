@@ -1,3 +1,11 @@
+<hr noshade="noshade">
+<center>
+<a href="wiki/Home"> [Home]</a>
+<a href="wiki/Git"> [Git]</a>
+<a href="wiki/Testing,-buildbot-and-the-test-farm"> [Testing,buildbot and the test farm]</a>
+</center>
+<hr noshade="noshade">
+
 # Brief introduction
 
 How to maintain code integrity despite numerous modifications (including bug insertion) ?
