@@ -155,7 +155,7 @@ In the ABINIT+git workflow:
 
 *  By default, all branches pushed on gitlab might be tested on-demand by the user.
 
-*  In order to be merged in the trunk, the branch has to be **on-track**, [as explained later](#what-is-an-on-track-branch). You have to issue a "merge request" on gitlab (to the trunk virtual developer). 
+*  In order to be merged in the trunk, the branch has to be **on-track**, [as explained later](#what-is-an-on-track-branch-). You have to issue a "merge request" on gitlab (to the trunk virtual developer). 
 
 *  Only branches that are **on-track** and that have succeeded (or passed) all the automatic tests are considered for merge (as was the case previously).
 
@@ -166,37 +166,34 @@ In the git philosophy, branches are often created, then merged, then destroyed. 
 
 ## How to trigger the action of buildbot ? (On-demand)
 
-The developer has to use the *git on-demand form on the ABINIT buildbot portal ([https:*bbportal.abinit.org](https///bbportal.abinit.org))//. The authentification is made with login/password of gitlab.
+The developer has to use the *git on-demand form on the ABINIT buildbot portal ([https://bbportal.abinit.org](https://bbportal.abinit.org)). The authentification is made with login/password of gitlab.
 
 One important feature has to be taken into account : with git, each commit is characterized by a SHA-1 code (40 hexadecimal characters). The four first characters actually define the commit with 1 combination out of 65536 4-character combinations, while the five first characters define the commit with 1 combination out of 1048576 5-character combinations.
 
 Gitlab knows the repository of the different users, the existing branches, as well as the SHA-1 code of each commit. The three following fields must be defined by the developer for buildbot to know which is the revision of ABINIT to be run:
- 1.  “User” : choose one of the existing User_ID from the menu. Default value : user_id .
- 2.  “Branch” : choose one of the existing User_ID from the menu. Default value : develop.
+ 1.  “User” : choose one of the existing User_ID from the menu. Default value : **user_id** .
+ 2.  “Branch” : choose one of the existing User_ID from the menu. Default value : **develop**.
  3.  “Commit” : the developer can enter a free text with the first hexadecimal characters of the SHA-1 code of the commit (in case different commits of the user on the branch have the same first characters, the last commit will be taken by buildbot). Default value : the last commit of User/Branch.
 
 
 ## What is an "on-track" branch ?
 
-For a develop branch to be **on-track**, a specific commit must be contained in the past history of the branch. This specific commit will be tagged in the trunk/develop branch (actually, corresponding to the definition of the start of the version).
+For a **develop** branch to be **on-track**, a specific commit must be contained in the past history of the branch. This specific commit will be tagged in the **trunk/develop** branch (actually, corresponding to the definition of the start of the version).
 
-For a release- branch to be **on-track**, not only a specific commit must be contained in the past history of the branch, but also the commit that starts the next development version **cannot** be present. Only one among the release- branches is **on-track** at any time.
+For a **release-*** branch to be **on-track**, not only a specific commit must be contained in the past history of the branch, but also the commit that starts the next development version **cannot** be present. Only one among the **release-*** branches is **on-track** at any time.
 
 As an example, suppose we were on ABINIT v9.0.0, and want to start preparing a release 9.0.1 (for release) and a new v9.1.0 (for development)   :
 
-*  a branch entitled release-9.0 will be forked from the develop branch ;
+*  a branch entitled **release-9.0** will be forked from the **develop** branch ;
 
-*  after this branching, the first commit in the release-9.0 branch will be tagged start-9.0, while the first commit in the develop is the commit d51ce822
+*  after this branching, the first commit in the **release-9.0** branch will be tagged start-9.0, while the first commit in the develop is the commit d51ce822
 
-*  for a develop branch to be considered **on-track** (and eligible for a merge request), the commit d51ce822 must be present ;
+*  for a **develop** branch to be considered **on-track** (and eligible for a merge request), the commit d51ce822 must be present ;
 
-*  for a release-9.0 branch to be considered **on-track** (and eligible for a merge request), the commit tagged start-9.0 must be present, while it will be forbidden to contain the commit d51ce822 .
+*  for a **release-9.0** branch to be considered **on-track** (and eligible for a merge request), the commit tagged start-9.0 must be present, while it will be forbidden to contain the commit d51ce822 .
 
 In complement to the start of a X.Y.Z version being tagged as "start-X.Y.Z",
 the commit that ends some X.Y.Z version of ABINIT will be tagged "X.Y.Z".
-
-
-
 
 
 ## What is shown in the Buildbot Status table ?
@@ -210,53 +207,53 @@ The selection capabilities of the Buildbot Status table are rather extended, you
 
 ## How and when will the merge in the master branch be done ?
 
-In order for your development to be incorporated, there should be a gitlab “merge request” from your specific user_id to the trunk. 
-For most branches of user_id, the merge request will be to the trunk/develop branch. 
+In order for your development to be incorporated, there should be a gitlab “merge request” from your specific **user_id** to the **trunk**. 
+For most branches of **user_id**, the merge request will be to the **trunk/develop** branch. 
 (See the list of merge requests at https://bbportal.abinit.org/#/mr)
 
-However, when a release- branch is ready to be merged, the "merge request" should target the corresponding trunk/release- branch. 
+However, when a **release-*** branch is ready to be merged, the "merge request" should target the corresponding **trunk/release-*** branch. 
 
-The master branch is only used by the trunk. So, never issue a merge request to trunk/master.
+The master branch is only used by the **trunk**. So, never issue a merge request to **trunk/master**.
 
-You are supposed to merge, inside your branches, specific tagged branches from the trunk user, in order to avoid divergences. These specific tagged branches will be advertised. As [mentioned earlier](developers/git/specificities_git_abinit#what_is_an_on-track_branch), the presence of such tagged commits allows one to identify whether the branch is **on-track**, before an automatic testing to be done.
+You are supposed to merge, inside your branches, specific tagged branches from the **trunk** user, in order to avoid divergences. These specific tagged branches will be advertised. As [mentioned earlier](#what-is-an-on-track-branch-), the presence of such tagged commits allows one to identify whether the branch is **on-track**, before an automatic testing to be done.
 
 ## How to synchronize with the "trunk" virtual user ?
 
-In order to keep your branches user_id/develop or 
-user_id/release- up to date with those of the trunk virtual user, you should first define git@gitlab.abinit.org:trunk/abinit.git as a remote :
+In order to keep your branches **user_id/develop** or **user_id/release-*** up to date with those of the **trunk** virtual user, you should first define git@gitlab.abinit.org:trunk/abinit.git as a remote :
 
-   git remote add trunk gitlab:trunk/abinit.git
+	git remote add trunk gitlab:trunk/abinit.git
 
 Then, in order to synchronize, in a first step, issue :
 
-   git fetch trunk
+	git fetch trunk
 
-then, if the develop branch is to be updated, supposing it is checked out, merge the trunk/develop in your develop : 
+then, if the **develop** branch is to be updated, supposing it is checked out, merge the **trunk/develop** in your **develop** : 
 
-   git merge remotes/trunk/develop
+	git merge remotes/trunk/develop
 
 You can combine the last two commands in one as:
 
-   git pull trunk develop
+	git pull trunk develop
 
 ## How to set up a "hotfix" branch to be merged in trunk/release-x.y ?
 
 If you have a hotfix, a new branch has to be created. To fix the ideas, let's suppose you want to communicate a bug fix to ABINITv9.8, you have to issue :
 
-   git branch release-9.8 start-9.8.0    (this creates the branch release-9.8 from the start-9.8.0 tag)
-   git checkout release-9.8
-   git merge remotes/trunk/release-9.8
-   git push -u origin release-9.8
+	git branch release-9.8 start-9.8.0    (this creates the branch release-9.8 from the start-9.8.0 tag)
+	git checkout release-9.8
+	git merge remotes/trunk/release-9.8
+	git push -u origin release-9.8
 
-That's it ! You can now make modifications in your release-9.8, then issue a merge request to the trunk/release-9.8 .
+That's it ! You can now make modifications in your **release-9.8**, then issue a merge request to the **trunk/release-9.8** .
 
 ## Additional info: how to not mess with your branches ? ... show-branch ...
 
 To see which branches are present in your current copy of abinit type:
-git show-branch -a 
+
+	git show-branch -a 
+
 (documented at [https://git-scm.com/docs/git-show-branch](https///git-scm.com/docs/git-show-branch)).
 This should also list the remotes (if not add -r). An example output:
-
 	
 
 	* [develop] Merge branch 'develop' of gitlab:trunk/abinit into develop
@@ -282,13 +279,13 @@ The second section shows commits, and can tell you the relation between the bran
 In order to avoid typing your password every time you issue a command that accesses gitlab,
 you have to introduce your public keys in your profile ( https://gitlab.abinit.org/profile/keys ).
 
-On your local machine, generate a ssh key of RSA type only WITHOUT passphrase :
+On your local machine, generate a ssh key of **RSA type** only **WITHOUT passphrase** :
 
     ssh-keygen -t rsa
     
-and call it *id_rsa_gitlab* .
+and call it **id_rsa_gitlab** .
 
-Then add a section in the  ~/.ssh/config file :
+Then add a section in the  **~/.ssh/config** file :
 
 	host gitlab
 	  Hostname gitlab.abinit.org
@@ -296,7 +293,7 @@ Then add a section in the  ~/.ssh/config file :
 	  KeepAlive yes
 	  IdentityFile ~/.ssh/id_rsa_gitlab
    
-and then, copy the public key *id_rsa_gitlab.pub* on gitlab.
+and then, copy the public key **id_rsa_gitlab.pub** on gitlab.
 
 Now, you can use (on your local machine) the following syntax :
 
@@ -315,4 +312,4 @@ To be sure the key is proposed each time git calls ssh, you can use ssh-agent:
     echo Agent pid 15590;
     ssh add ~/.ssh/id_rsa_gitlab # add the corresponding ssh key for gitlab
 
-For further details, please consult the official documentation `<https://gitlab.abinit.org/help/ssh/README.md>`
+<!--For further details, please consult the official documentation https://gitlab.abinit.org/help/ssh/README.md-->
