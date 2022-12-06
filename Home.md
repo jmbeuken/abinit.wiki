@@ -1,4 +1,4 @@
-ABINIT Wiki
+# ABINIT Wiki
 
 <hr noshade="noshade">
 <center>
@@ -7,3 +7,5 @@ ABINIT Wiki
 <a href="wiki/Testing,-buildbot-and-the-test-farm"> [Testing,buildbot and the test farm]</a>
 </center>
 <hr noshade="noshade">
+
+### Introduction
