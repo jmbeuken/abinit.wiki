@@ -57,7 +57,7 @@ On your local machine, generate a ssh key of **RSA type** only **WITHOUT passphr
     
 and call it **id_rsa_gitlab** .
 
-Then add a section in the  ~/.ssh/config file :
+Then add a section in the **~/.ssh/config** file :
 
 	host gitlab
 	  Hostname gitlab.abinit.org
@@ -69,11 +69,11 @@ and then, copy the public key **id_rsa_gitlab.pub** on gitlab.
 
 Now, you can use (on your local machine) the following syntax :
 
-	git clone gitlab:**user_id**/abinit.git
+	git clone gitlab:user_id/abinit.git
 
 instead of the above-mentioned
 
-	git clone git@gitlab.abinit.org:**user_id**/abinit.git
+	git clone git@gitlab.abinit.org:user_id/abinit.git
 
 To be sure the key is proposed each time git calls ssh, you can use ssh-agent:
 
@@ -91,7 +91,7 @@ If you are using and/or developing Abinit-related packages located on Launchpad,
 
 	git config --global "url.git+ssh://USER@git.launchpad.net/.insteadOf" "lp:"
 
-where you replace *USER* by your Launchpad user name.
+where you replace **USER** by your Launchpad user name.
 
 Once done, you can interact with Launchpad through the "lp:" prefix, e.g.:
 
@@ -109,43 +109,44 @@ or:
 
 Let us suppose that you are one of the ABINIT developers ...
 
-Every "physical" developer of ABINIT using gitlab has his/her specific *user_id* (e.g. *gonze*).
-Moreover, an additional "virtual" developer, called *trunk*, is also defined.
+Every "physical" developer of ABINIT using gitlab has his/her specific **user_id** (e.g. **gonze**).
+Moreover, an additional "virtual" developer, called **trunk**, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
-git@gitlab.abinit.org:*user_id*/abinit.git. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button. You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
+git@gitlab.abinit.org:**user_id**/abinit.git. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
+You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
 
-In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](developers/git/specificities_git_abinit#Additional_infosetup_of_the_ssh_environment). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
+In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#Additional_infosetup_of_the_ssh_environment). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
 
-You have by default a master branch and a develop branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this master branch will be of little use for the "physical" developers (including you), as we will see later, while the develop and release- branches will be quite important for you.
+You have by default a **master** branch and a **develop** branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this **master** branch will be of little use for the "physical" developers (including you), as we will see later, while the **develop** and release-* branches will be quite important for you.
 
+The visibility level of the ABINIT projects of the **user_id** developers and of the **trunk** developer is "internal". The **trunk/abinit.git** (well, only the **master** branch) is however mirrored on github.
 
-The visibility level of the ABINIT projects of the user_id developers and of the trunk developer is "internal". The trunk/abinit.git (well, only the master branch) is however mirrored on github.
 ## (Quick start) Cloning from gitlab
 
-In order to clone from the gitlab repository to your gitlab repository on your local machine (either for the first time, or in order to restart from a fresh copy of the gitlab repository), the recommended command is : \\
-	git clone gitlab:*user_id*/abinit.git -b develop\\
-where user_id is to be replaced by the adequate name.\\
-\\
-[Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is : \\
-git clone git@gitlab.abinit.org:user_id/abinit.git \\
-However, with the proper SSH environment, the following "clone" command can be used : \\
-git clone gitlab:user_id/abinit.git \\
+In order to clone from the gitlab repository to your gitlab repository on your local machine (either for the first time, or in order to restart from a fresh copy of the gitlab repository), the recommended command is :  
+	git clone gitlab:*user_id*/abinit.git -b develop
+where user_id is to be replaced by the adequate name.
+
+[Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is :
+git clone git@gitlab.abinit.org:user_id/abinit.git
+However, with the proper SSH environment, the following "clone" command can be used :
+git clone gitlab:user_id/abinit.git
 This will clone the master, while the usual working branch is the
-develop branch, that can be obtained directly with the above-mentioned command.]\\
-\\
-After some modifications, using the git commands (e.g. git add, git commit ...), you can push on the gitlab server thanks to : \\
-git push \\
-[ or\\
-git push --tags       ( double-dash before tags )\\
-if tags have been introduced...]\\
-In order for the modifications to be merged in the trunk, a merge request has to be issued, as described later.\\
-\\
-The same might be done for other branches, created from the local develop one, using the commands : \\ 
-git branch another_branch \\
-git checkout another_branch \\
-For pushing, the first time, use : \\
- git push -u origin another_branch.\\
+develop branch, that can be obtained directly with the above-mentioned command.]
+
+After some modifications, using the git commands (e.g. git add, git commit ...), you can push on the gitlab server thanks to :   
+git push  
+[ or  
+git push --tags       ( **double-dash before tags** )  
+if tags have been introduced...]  
+In order for the modifications to be merged in the trunk, a merge request has to be issued, as described later.
+
+The same might be done for other branches, created from the local develop one, using the commands :  
+**git branch another_branch**  
+**git checkout another_branch**  
+For pushing, the first time, use :**  
+**git push -u origin another_branch**. 
 You are able to create your own additional branches, either locally or on gitlab. The name is your own choice.
 
 
@@ -276,6 +277,7 @@ The syntax is compact but a bit barbaric: the first section gives you the branch
 	*  + +  [trunk/develop] Import inside gitlab develop, the modifications from v8.6.2 to v8.6.3 
 
 The second section shows commits, and can tell you the relation between the branches. Commits are marked with a + in each column for each branch they are included in, and merges with a -. Note that the master branches are never used, the top commit is a merge of trunk into the current develop, and the second commit is contained in the currently active, the origin/develop (of which it is just a clone), and the trunk/develop branches.
+
 ## Additional info: Setup of the SSH environment
 
 In order to avoid typing your password every time you issue a command that accesses gitlab,
@@ -290,16 +292,19 @@ and call it *id_rsa_gitlab* .
 Then add a section in the  ~/.ssh/config file :
 
 	host gitlab
-	Hostname gitlab.abinit.org
-	User git
-	KeepAlive yes
-	IdentityFile ~/.ssh/id_rsa_gitlab
+	  Hostname gitlab.abinit.org
+	  User git
+	  KeepAlive yes
+	  IdentityFile ~/.ssh/id_rsa_gitlab
    
 and then, copy the public key *id_rsa_gitlab.pub* on gitlab.
 
 Now, you can use (on your local machine) the following syntax :
+
 	git clone gitlab:user_id/abinit.git
+
 instead of the above-mentioned
+
 	git clone git@gitlab.abinit.org:user_id/abinit.git
 
 To be sure the key is proposed each time git calls ssh, you can use ssh-agent:
