@@ -33,7 +33,7 @@ where you replace *Firstname*, *Lastname*, *someone@someserver.somedomain*, and 
 
 ## Configuring Git for the Abinit Forge
 
-Once you have configured SSH to access the Abinit Forge, if this is the only remote address you use, the only thing you have to do with Git is using the *abinit-forge* keyword when dealing with the Forge.
+Once you have configured SSH to access the Abinit Forge, if this is the only remote address you use, the only thing you have to do with Git is using the **abinit-forge** keyword when dealing with the Forge.
 
 To clone your repository, just type the following:
 
@@ -51,11 +51,11 @@ If you had already cloned your repository before setting SSH and want to benefit
 In order to avoid typing your password every time you issue a command that accesses gitlab,
 you have to introduce your public keys in your profile ( https://gitlab.abinit.org/profile/keys ).
 
-On your local machine, generate a ssh key of RSA type only WITHOUT passphrase :
+On your local machine, generate a ssh key of **RSA type** only **WITHOUT passphrase** :
 
     ssh-keygen -t rsa
     
-and call it *id_rsa_gitlab* .
+and call it **id_rsa_gitlab** .
 
 Then add a section in the  ~/.ssh/config file :
 
@@ -65,15 +65,15 @@ Then add a section in the  ~/.ssh/config file :
 	  KeepAlive yes
 	  IdentityFile ~/.ssh/id_rsa_gitlab
 
-and then, copy the public key *id_rsa_gitlab.pub* on gitlab.
+and then, copy the public key **id_rsa_gitlab.pub** on gitlab.
 
 Now, you can use (on your local machine) the following syntax :
 
-	git clone gitlab:*user_id*/abinit.git
+	git clone gitlab:**user_id**/abinit.git
 
 instead of the above-mentioned
 
-	git clone git@gitlab.abinit.org:*user_id*/abinit.git
+	git clone git@gitlab.abinit.org:**user_id**/abinit.git
 
 To be sure the key is proposed each time git calls ssh, you can use ssh-agent:
 
@@ -110,7 +110,7 @@ or:
 Let us suppose that you are one of the ABINIT developers ...
 
 Every "physical" developer of ABINIT using gitlab has his/her specific *user_id* (e.g. *gonze*).
-Moreover, an additional "virtual" developer, called trunk, is also defined.
+Moreover, an additional "virtual" developer, called *trunk*, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
 git@gitlab.abinit.org:*user_id*/abinit.git. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button. You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
