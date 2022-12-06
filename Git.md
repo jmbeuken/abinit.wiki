@@ -128,21 +128,20 @@ In order to clone from the gitlab repository to your gitlab repository on your l
 	git clone gitlab:*user_id*/abinit.git -b develop
 where user_id is to be replaced by the adequate name.
 
-[Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is :
-git clone git@gitlab.abinit.org:user_id/abinit.git
-However, with the proper SSH environment, the following "clone" command can be used :
-git clone gitlab:user_id/abinit.git
-This will clone the master, while the usual working branch is the
-develop branch, that can be obtained directly with the above-mentioned command.]
+[Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is :  
+**git clone git@gitlab.abinit.org:user_id/abinit.git**  
+However, with the proper SSH environment, the following "clone" command can be used :  
+**git clone gitlab:user_id/abinit.git**  
+This will clone the **master**, while the usual working branch is the **develop** branch, that can be obtained directly with the above-mentioned command.]
 
 After some modifications, using the git commands (e.g. git add, git commit ...), you can push on the gitlab server thanks to :   
-git push  
+**git push**  
 [ or  
-git push --tags       ( **double-dash before tags** )  
+**git push --tags**       ( **double-dash before tags** )  
 if tags have been introduced...]  
-In order for the modifications to be merged in the trunk, a merge request has to be issued, as described later.
+In order for the modifications to be merged in the **trunk**, a merge request has to be issued, as described later.
 
-The same might be done for other branches, created from the local develop one, using the commands :  
+The same might be done for other branches, created from the local **develop** one, using the commands :  
 **git branch another_branch**  
 **git checkout another_branch**  
 For pushing, the first time, use :**  
