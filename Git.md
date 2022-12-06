@@ -116,7 +116,7 @@ On the ABINIT gitlab server, an ABINIT project can be defined, specifically for 
 git@gitlab.abinit.org:**user_id**/abinit.git. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
 You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
 
-In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#Additional_infosetup_of_the_ssh_environment). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
+In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#additional-infosetup-of-the-ssh-environment). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
 
 You have by default a **master** branch and a **develop** branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this **master** branch will be of little use for the "physical" developers (including you), as we will see later, while the **develop** and release-* branches will be quite important for you.
 
@@ -125,7 +125,7 @@ The visibility level of the ABINIT projects of the **user_id** developers and of
 ## (Quick start) Cloning from gitlab
 
 In order to clone from the gitlab repository to your gitlab repository on your local machine (either for the first time, or in order to restart from a fresh copy of the gitlab repository), the recommended command is :  
-	git clone gitlab:*user_id*/abinit.git -b develop
+	git clone gitlab:*user_id*/abinit.git -b develop  
 where user_id is to be replaced by the adequate name.
 
 [Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is :  
@@ -155,13 +155,13 @@ In the ABINIT+git workflow:
 
 *  By default, all branches pushed on gitlab might be tested on-demand by the user.
 
-*  In order to be merged in the trunk, the branch has to be **on-track**, [as explained later](developers/git/specificities_git_abinit#what_is_an_on-track_branch). You have to issue a "merge request" on gitlab (to the trunk virtual developer). 
+*  In order to be merged in the trunk, the branch has to be **on-track**, [as explained later](#what-is-an-on-track-branch). You have to issue a "merge request" on gitlab (to the trunk virtual developer). 
 
 *  Only branches that are **on-track** and that have succeeded (or passed) all the automatic tests are considered for merge (as was the case previously).
 
-The develop branch in the ABINIT naming scheme corresponds to the development stage. The release- branches in the ABINIT naming scheme  corresponds to release candidates or hotfix branches. It is slightly simpler than the gitflow naming scheme.
+The **develop** branch in the ABINIT naming scheme corresponds to the development stage. The **release-*** branches in the ABINIT naming scheme  corresponds to release candidates or hotfix branches. It is slightly simpler than the gitflow naming scheme.
 
-In the git philosophy, branches are often created, then merged, then destroyed. The ABINIT developer is encouraged to take advantage of this flexibility. However, many developers work only on one main project, and will already be satisfied by simply using their develop branch.
+In the git philosophy, branches are often created, then merged, then destroyed. The ABINIT developer is encouraged to take advantage of this flexibility. However, many developers work only on one main project, and will already be satisfied by simply using their **develop** branch.
 
 
 ## How to trigger the action of buildbot ? (On-demand)
