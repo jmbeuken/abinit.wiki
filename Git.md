@@ -35,11 +35,11 @@ where you replace *Firstname*, *Lastname*, *someone@someserver.somedomain*, and 
 
 Once you have configured SSH to access the Abinit Forge, if this is the only remote address you use, the only thing you have to do with Git is using the *abinit-forge* keyword when dealing with the Forge.
 
-To clone your repository, just type the following:
+To clone your repository, just type the following:  
 	git clone abinit-forge:DEVELOPER/abinit
 where you replace *DEVELOPER* by your Abinit Forge login.
 
-If you had already cloned your repository before setting SSH and want to benefit from this new configuration, just go to the top directory of your Abinit working tree and type:
+If you had already cloned your repository before setting SSH and want to benefit from this new configuration, just go to the top directory of your Abinit working tree and type:  
 	git remote set-url origin abinit-forge:DEVELOPER/abinit
 
 
@@ -57,10 +57,10 @@ and call it *id_rsa_gitlab* .
 Then add a section in the  ~/.ssh/config file :
 
 	host gitlab
-	Hostname gitlab.abinit.org
-	User git
-	KeepAlive yes
-	IdentityFile ~/.ssh/id_rsa_gitlab
+	  Hostname gitlab.abinit.org
+	  User git
+	  KeepAlive yes
+	  IdentityFile ~/.ssh/id_rsa_gitlab
 
 and then, copy the public key *id_rsa_gitlab.pub* on gitlab.
 
@@ -87,9 +87,9 @@ If you are using and/or developing Abinit-related packages located on Launchpad,
 
 where you replace *USER* by your Launchpad user name.
 
-Once done, you can interact with Launchpad through the "lp:" prefix, e.g.:
+Once done, you can interact with Launchpad through the "lp:" prefix, e.g.:  
 	git clone lp:abinit-fallbacks
-or:
+or:  
 	git clone lp:~abinit-fallbacks-developers/libpsml
 
 ***
