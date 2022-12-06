@@ -116,7 +116,7 @@ On the ABINIT gitlab server, an ABINIT project can be defined, specifically for 
 git@gitlab.abinit.org:**user_id**/abinit.git. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
 You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
 
-In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#additional-infosetup-of-the-ssh-environment). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
+In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#additional-info-setup-of-the-ssh-environment-1). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
 
 You have by default a **master** branch and a **develop** branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this **master** branch will be of little use for the "physical" developers (including you), as we will see later, while the **develop** and release-* branches will be quite important for you.
 
@@ -145,7 +145,8 @@ The same might be done for other branches, created from the local **develop** on
 **git branch another_branch**  
 **git checkout another_branch**  
 For pushing, the first time, use :**  
-**git push -u origin another_branch**. 
+**git push -u origin another_branch**.
+ 
 You are able to create your own additional branches, either locally or on gitlab. The name is your own choice.
 
 
