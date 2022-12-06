@@ -4,6 +4,7 @@ As an Abinit Developer, you might want to make it easier and more comfortable fo
 
 Here, we will suppose that you have already configured your Gitlab account properly and added the relevant SSH public keys to your profile, and that you have opened a terminal.
 Note that with Gitlab account we mean an account on our **internal server** at gitlab.abinit.org and not an account on the gitlab.com portal!
+
 ## Configuring SSH
 
 To be able to push your contributions to the Abinit Forge efficiently, you need to add the following section to your *~/.ssh/config*. Just create the file if it does not exist.
@@ -13,7 +14,6 @@ To be able to push your contributions to the Abinit Forge efficiently, you need 
 	    User git
 	    ServerAliveInterval 52
 	    Compression yes
-
 
 You will then be able to use the *abinit-forge* keyword with Git to clone, pull, and push, to your repository. Later, whenever you need to tune any SSH-related parameter, you will just have to edit *~/.ssh/config* and all your changes will be automatically and instantly available to Git, in all your working trees.
 
@@ -35,11 +35,14 @@ where you replace *Firstname*, *Lastname*, *someone@someserver.somedomain*, and 
 
 Once you have configured SSH to access the Abinit Forge, if this is the only remote address you use, the only thing you have to do with Git is using the *abinit-forge* keyword when dealing with the Forge.
 
-To clone your repository, just type the following:  
+To clone your repository, just type the following:
+
 	git clone abinit-forge:DEVELOPER/abinit
+
 where you replace *DEVELOPER* by your Abinit Forge login.
 
-If you had already cloned your repository before setting SSH and want to benefit from this new configuration, just go to the top directory of your Abinit working tree and type:  
+If you had already cloned your repository before setting SSH and want to benefit from this new configuration, just go to the top directory of your Abinit working tree and type:
+
 	git remote set-url origin abinit-forge:DEVELOPER/abinit
 
 
@@ -65,8 +68,11 @@ Then add a section in the  ~/.ssh/config file :
 and then, copy the public key *id_rsa_gitlab.pub* on gitlab.
 
 Now, you can use (on your local machine) the following syntax :
-	git clone gitlab:*user_id*/abinit.git   
+
+	git clone gitlab:*user_id*/abinit.git
+
 instead of the above-mentioned
+
 	git clone git@gitlab.abinit.org:*user_id*/abinit.git
 
 To be sure the key is proposed each time git calls ssh, you can use ssh-agent:
@@ -87,9 +93,12 @@ If you are using and/or developing Abinit-related packages located on Launchpad,
 
 where you replace *USER* by your Launchpad user name.
 
-Once done, you can interact with Launchpad through the "lp:" prefix, e.g.:  
+Once done, you can interact with Launchpad through the "lp:" prefix, e.g.:
+
 	git clone lp:abinit-fallbacks
-or:  
+
+or:
+
 	git clone lp:~abinit-fallbacks-developers/libpsml
 
 ***
