@@ -11,8 +11,7 @@
 ***bold and italics***
 'monospace'
 ^^underline me^^
-`#0969DA`
-`Emphasize`
+`Emphasized with back ticks` (`)
 `Try to emphasize and **bold** and *italics*`
 **Try to bold and `emphasize`**
 
