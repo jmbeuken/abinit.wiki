@@ -9,6 +9,8 @@
 
 # Access configuration
 
+<p style="color:red;">This is a paragraph.</p>
+
 As an Abinit Developer, you might want to make it easier and more comfortable for you to access the relevant repositories and tune your access parameters whenever needed, without having to restart from scratch every time you change something. There are two software components you need to tweak in order to achieve this: SSH and Git.
 
 Here, we will suppose that you have already configured your Gitlab account properly and added the relevant SSH public keys to your profile, and that you have opened a terminal.
@@ -118,7 +120,7 @@ or:
 
 Let us suppose that you are one of the ABINIT developers ...
 
-Every "physical" developer of ABINIT using gitlab has his/her specific <b style="color:red;">user_id</b> (e.g. **gonze**).
+Every "physical" developer of ABINIT using gitlab has his/her specific **user_id** (e.g. **gonze**).
 Moreover, an additional "virtual" developer, called **trunk**, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
