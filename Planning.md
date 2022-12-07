@@ -13,10 +13,11 @@
 
 ## ABINITv9.9 planning
 
-** For new developments **
+**For new developments**
 
 $\textcolor{red}{\text{January 4, 2022 (tentatively) :}}$  
-$\textcolor{red}{\text{Merge ABINITv9.9.1 contributions and 9.8.1+9.8.2 documentation modification and bug fixes. Start ABINITv9.9.2, for continuing new developments}}$
+$\textcolor{red}{\text{Merge ABINITv9.9.1 contributions and 9.8.1+9.8.2 documentation modification and bug fixes.}}$
+$\textcolor{red}{\text{Start ABINITv9.9.2, for continuing new developments}}$
 
 [DONE] December 4, 2022 :  
 Merge ABINITv9.9.0 contributions and 9.8.0 documentation modification and bug fixes, frozen at commit 651a9c33c. Start ABINITv9.9.1, for continuing new developments, at commit 45a81c834. 
@@ -26,11 +27,11 @@ Init v9.9.0, at commit d700ee23, branched from frozen ABINITv9.7.5.
 
 ## ABINITv9.8 planning
 
-** For release/hotfixes/production  **
+**For release/hotfixes/production**
 
-
-August 12, 2022 :  
-Merge ABINITv9.8.0 contributions (documentation modification and bug fixes). Start ABINITv9.8.1, for checking and release
+$\textcolor{red}{\text{August 12, 2022 :}}$  
+$\textcolor{red}{\text{Merge ABINITv9.8.0 contributions (documentation modification and bug fixes).}}$  
+$\textcolor{red}{\text{Start ABINITv9.8.1, for checking and release}}$
 
 
 [DONE] July 24, 2022 :  
@@ -39,7 +40,7 @@ Init v9.8.0, for further developments, at commit 3320e81d, branched from frozen 
 
 ## ABINITv9.7 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] July 24, 2022 :  
 Merge ABINITv9.7.5, final commit 0ecac95f. Start ABINITv9.9.0, for new developments and v9.8.0 for future release.
@@ -64,7 +65,7 @@ Init v9.7.0, for further developments, at commit 93cc3caa, branched from frozen 
 
 ## ABINITv9.6 planning
 
-** For release/hotfixes/production **
+**For release/hotfixes/production**
 
 [DONE] March 23, 2022 :  
 Merge ABINITv9.6.3 contributions inside v9.7.2 . The trunk/release-9.6 had diverged from trunk/develop , so there will be no additional release of v9.6 beyond v9.6.2.
@@ -84,7 +85,7 @@ Init v9.6.0, at commit f7dafb28, branched from frozen ABINITv9.5.3. Soon, the do
 
 ## ABINITv9.5 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] September 6, 2021 :  
 Merge ABINITv9.5.4 contributions. Final commit c2c94608. Start ABINITv9.7.0, for new developments and v9.6.0 for future release.
@@ -126,7 +127,7 @@ Init v9.4.0, at commit 6d288cf1, branched from frozen ABINITv9.3.4, with full do
 
 ## ABINITv9.3 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] February 15, 2021 :  
 Merge ABINITv9.3.4 contributions, commit 322ba0, Start ABINITv9.4.0 (6d288cf1 - for release) and ABINITv9.5.0 (a68a9e13 - for development).
@@ -163,7 +164,7 @@ Init v9.2.0, Branched from frozen ABINITv9.1.6. Init at commit fbe22c0b. Modific
 
 ## ABINITv9.1 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] September 1, 2020 :  
 Merge ABINITv9.1.6. Launch v9.2.0 (for release) and v9.3.0 (for development).
@@ -216,7 +217,7 @@ New build system: script to convert automatically from the old .ac to the new.ac
 
 ## ABINITv8.11 planning
 
-** For new developments **
+**For new developments**
 
 This version will be the last in the v8 series, but will not be delivered publicly. Its sole purpose is to prepare v9. We will switch to v9 afterwards (v9.0 for initial beta testing, v9.1 for development, then later v9.2 for production). v9 will have new build system without abilint, will need F2003-enabled compiler, will have netcdf4/HDF5 as requirement, will allow the input file to contain all the "files" file information, and other changes that may break backward compatibility (e.g. remove support for old versions of libraries)  ... In this context, modifications that breaks backwards compatibility are already accepted in v8.11.x . The v9.0 is expected early 2020.
 
@@ -271,7 +272,7 @@ Initialize trunk/develop for v8.11.0 developement, with tag "start-8.11.0".
 
 ## ABINITv8.10 planning
 
-** For release/hotfixes/production **
+**For release/hotfixes/production**
 
 [DONE] June 24, 2019 :  
 trunk/release-8.10 tagged "8.10.3". Frozen version 8.10.3 is a production version, with full documentation, delivered on the Web. With respect to v8.10.2, only critical bug fixes, and improved documentation. Final release of v8.10.
@@ -291,7 +292,7 @@ Create trunk/release-8.10 branch, tagged "start-8.10.0".
 
 ## ABINITv8.9 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] Sept 12, 2018 :  
 Merge ABINITv8.9.4 contribs. Freeze trunk/develop tagged "8.9.4". 
@@ -315,7 +316,7 @@ Initialize trunk/develop for v8.9.0 developement, with tag "start-8.9.0".
 
 ## ABINITv8.8 planning
 
-** For release/production **
+**For release/production**
 
 [DONE] July 27, 2018 :  
 trunk/release-8.8 tagged "8.8.4". Frozen version 8.8.4 is a production version, with full documentation. Final release of v8.8.
@@ -336,7 +337,7 @@ Freeze trunk/release-8.8.0 tagged "8.8.0". trunk/release-8.8 started, tagged "st
 Create trunk/release-8.8.0 branch, tagged "start-8.8.0".
 ## ABINITv8.7 planning
 
-** For new developments **
+**For new developments**
 
 [DONE] April 2, 2018 (or earlier, if possible) :  
 Freeze trunk/develop tagged "8.7.7" as soon as the doc html files are under full control of abirules. End of v8.7. A branch “release-8.8.0” is then prepared for release, with tag “release-8.8.0”. Further developments (in trunk/develop) should include the tag “start-8.9.0”.
@@ -369,7 +370,7 @@ Initialize trunk/develop for v8.7.0 developement, with tag "start-8.7.0".
 
 ## ABINITv8.6 planning
 
-** For release/production **
+**For release/production**
 
 [DONE] Due the release of 8.8.1 in March, ABINITv8.6.4 will not be delivered ...   
 Freeze trunk/hotfix-8.6 and tag it "8.6.4". Frozen version 8.6.4 is a production version, available on the Web, likely the last of the v8.6 series.
@@ -392,7 +393,7 @@ Create trunk/release-8.6.0 branch, tagged "start-8.6.0".
 
 ## ABINITv8.5 planning
 
-** For new developments **
+**For new developments**
 
 
 [DONE] September 23, 2017 :  
@@ -414,7 +415,7 @@ The trunk/develop initialized for v8.5.0 developement, with tag "start-8.5.0".
 
 ## ABINITv8.4 planning
 
-** For release/production **
+**For release/production**
 
 [DONE] September 20, 2017 :  
 trunk/hotfix-8.4 tagged "8.4.4". Frozen version 8.4.4 delivered on the Web is a production version, with full documentation, placed on the Web.
