@@ -1,8 +1,9 @@
 <hr noshade="noshade">
 <center>
 <a href="Home"> [Home]</a>
-<a href="Git"> [Git]</a>
+<a href="Planning"> [Planning]</a>
 <a href="Testing,-buildbot-and-the-test-farm"> [Testing,buildbot and the test farm]</a>
+<a href="Git"> [Git]</a>
 </center>
 <hr noshade="noshade">
 
