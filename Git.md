@@ -12,6 +12,7 @@
 'monospace'
 ^^underline me^^
 `#0969DA`
+`Emphasize`
 
 # Access configuration
 
