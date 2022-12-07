@@ -9,7 +9,7 @@
 
 # Access configuration
 
-<p style="color:red;">This is a paragraph.</p>
+<span style="color:blue">some *blue* text</span>
 
 As an Abinit Developer, you might want to make it easier and more comfortable for you to access the relevant repositories and tune your access parameters whenever needed, without having to restart from scratch every time you change something. There are two software components you need to tweak in order to achieve this: SSH and Git.
 
