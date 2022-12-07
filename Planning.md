@@ -14,10 +14,9 @@
 ## ABINITv9.9 planning
 
 ** For new developments **
-<span style="color:red">
-January 4, 2022 (tentatively) :  
-Merge ABINITv9.9.1 contributions and 9.8.1+9.8.2 documentation modification and bug fixes. Start ABINITv9.9.2, for continuing new developments
-</span>
+
++ January 4, 2022 (tentatively) :  +
++ Merge ABINITv9.9.1 contributions and 9.8.1+9.8.2 documentation modification and bug fixes. Start ABINITv9.9.2, for continuing new developments  +
 
 [DONE] December 4, 2022 :  
 Merge ABINITv9.9.0 contributions and 9.8.0 documentation modification and bug fixes, frozen at commit 651a9c33c. Start ABINITv9.9.1, for continuing new developments, at commit 45a81c834. 
