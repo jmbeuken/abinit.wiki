@@ -1,11 +1,3 @@
-<hr noshade="noshade">
-<center>
-<a href="Home"> [Home]</a>
-<a href="Planning"> [Planning]</a>
-<a href="Testing,-buildbot-and-the-test-farm"> [Testing,buildbot and the test farm]</a>
-<a href="Git"> [Git]</a>
-</center>
-<hr noshade="noshade">
 import { Component } from '@angular/core';
   import { MovieService } from './services/movie.service';
 
@@ -18,6 +10,14 @@ import { Component } from '@angular/core';
   export class AppComponent {
     title = 'app works!';
   }
+<hr noshade="noshade">
+<center>
+<a href="Home"> [Home]</a>
+<a href="Planning"> [Planning]</a>
+<a href="Testing,-buildbot-and-the-test-farm"> [Testing,buildbot and the test farm]</a>
+<a href="Git"> [Git]</a>
+</center>
+<hr noshade="noshade">
 
 # Access configuration
 
