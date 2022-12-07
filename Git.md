@@ -13,6 +13,9 @@
 ^^underline me^^
 `#0969DA`
 `Emphasize`
+`Try to emphasize and **bold** and *italics*`
+**Try to bold and `emphasize`**
+
 
 # Access configuration
 
