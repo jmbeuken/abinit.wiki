@@ -131,7 +131,7 @@ Every "physical" developer of ABINIT using gitlab has his/her specific `user_id`
 Moreover, an additional "virtual" developer, called `trunk`, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
- **git@gitlab.abinit.org:`user_id`/abinit.git**. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
+ **git@gitlab.abinit.org:user_id/abinit.git**. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
 You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
 
 In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#additional-info-setup-of-the-ssh-environment-1). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
@@ -143,7 +143,7 @@ The visibility level of the ABINIT projects of the `user_id` developers and of t
 ## (Quick start) Cloning from gitlab
 
 In order to clone from the gitlab repository to your gitlab repository on your local machine (either for the first time, or in order to restart from a fresh copy of the gitlab repository), the recommended command is :  
-	git clone gitlab:*user_id*/abinit.git -b develop  
+	git clone gitlab:`user_id`/abinit.git -b develop  
 where user_id is to be replaced by the adequate name.
 
 [Additional explanation : the normal "clone" command from the gitlab repository to his/her gitlab repository on his/her local machine is :  
