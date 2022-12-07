@@ -7,9 +7,8 @@
 </center>
 <hr noshade="noshade">
 
-<!-- # Planning of merges -->
-
-<!-- (the planning before ABINITv8.4 is stored at [http://dev.abinit.org/status/planning-of-merges](http://dev.abinit.org/status/planning-of-merges)) --> 
+<!-- (the planning before ABINITv8.4 is stored at [http://dev.abinit.org/status/planning-of-merges](http://dev.abinit.org/status/planning-of-merges)) -->
+<!-- concerning color, see this thread : https://github.com/github/markup/issues/1440 -->
 
 ## ABINITv9.9 planning
 
@@ -32,7 +31,6 @@ Init v9.9.0, at commit d700ee23, branched from frozen ABINITv9.7.5.
 $\textcolor{red}{\textsf{August 12, 2022 :}}$  
 $\textcolor{red}{\textsf{Merge ABINITv9.8.0 contributions (documentation modification and bug fixes).}}$  
 $\textcolor{red}{\textsf{Start ABINITv9.8.1, for checking and release}}$
-$$\color{red}{Start ABINITv9.8.1, for checking and release}$$
 
 
 [DONE] July 24, 2022 :  
