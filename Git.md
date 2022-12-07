@@ -118,7 +118,7 @@ or:
 
 Let us suppose that you are one of the ABINIT developers ...
 
-Every "physical" developer of ABINIT using gitlab has his/her specific **user_id** (e.g. **gonze**).
+Every "physical" developer of ABINIT using gitlab has his/her specific <b style="color:red;">user_id</b> (e.g. **gonze**).
 Moreover, an additional "virtual" developer, called **trunk**, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
