@@ -11,6 +11,7 @@
 ***bold and italics***
 'monospace'
 ^^underline me^^
+`#0969DA`
 
 # Access configuration
 
