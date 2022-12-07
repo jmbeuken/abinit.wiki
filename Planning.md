@@ -30,7 +30,8 @@ Init v9.9.0, at commit d700ee23, branched from frozen ABINITv9.7.5.
 **For release/hotfixes/production**
 
 $\textcolor{red}{\textsf{August 12, 2022 :}}$  
-$\textcolor{red}{\textsf{Merge ABINITv9.8.0 contributions (documentation modification and bug fixes). Start ABINITv9.8.1, for checking and release}}$
+$\textcolor{red}{\textsf{Merge ABINITv9.8.0 contributions (documentation modification and bug fixes).}}$  
+$\textcolor{red}{\textsf{Start ABINITv9.8.1, for checking and release}}$
 
 
 [DONE] July 24, 2022 :  
