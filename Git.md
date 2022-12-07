@@ -7,6 +7,11 @@
 </center>
 <hr noshade="noshade">
 
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
+
 # Access configuration
 
 As an Abinit Developer, you might want to make it easier and more comfortable for you to access the relevant repositories and tune your access parameters whenever needed, without having to restart from scratch every time you change something. There are two software components you need to tweak in order to achieve this: SSH and Git.
