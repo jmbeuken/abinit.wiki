@@ -7,7 +7,7 @@
 </center>
 <hr noshade="noshade">
 
-# Planning of merges
+<!-- # Planning of merges -->
 
 <!-- (the planning before ABINITv8.4 is stored at [http://dev.abinit.org/status/planning-of-merges](http://dev.abinit.org/status/planning-of-merges)) --> 
 
