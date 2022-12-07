@@ -11,7 +11,7 @@
 ***bold and italics***
 'monospace'
 ^^underline me^^
-`Emphasized with back ticks` (`)
+`Emphasized with back ticks`
 `Try to emphasize and **bold** and *italics*`
 **Try to bold and `emphasize`**
 
@@ -127,18 +127,18 @@ or:
 
 Let us suppose that you are one of the ABINIT developers ...
 
-Every "physical" developer of ABINIT using gitlab has his/her specific **user_id** (e.g. **gonze**).
-Moreover, an additional "virtual" developer, called **trunk**, is also defined.
+Every "physical" developer of ABINIT using gitlab has his/her specific `user_id` (e.g. `gonze`).
+Moreover, an additional "virtual" developer, called `trunk`, is also defined.
 
 On the ABINIT gitlab server, an ABINIT project can be defined, specifically for you, with address 
- `git@gitlab.abinit.org:**user_id**/abinit.git`. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
+ **git@gitlab.abinit.org:`user_id`/abinit.git**. In order to do this, log on https://gitlab.abinit.org, go to "Explore projects", find "Trunk / Abinit" (+perhaps select "All"), then click on the "Fork" button.  
 You need to contact Jean-Michel Beuken to have access to the ABINIT gitlab.
 
 In order to start to work locally (not on the ABINIT gitlab server, but on your own machine), you should setup the SSH environment for gitlab, as described  [in the last section of this document](#additional-info-setup-of-the-ssh-environment-1). In particular on some machines you need to have an ssh agent running with your rsa key already available, so that git finds it when it runs ssh.
 
-You have by default a **master** branch and a **develop** branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this **master** branch will be of little use for the "physical" developers (including you), as we will see later, while the **develop** and release-* branches will be quite important for you.
+You have by default a `master` branch and a `develop` branch in your repository, but can create or work on other branches, following the philosophy of git. In particular, according to  [gitflow](http://nvie.com/posts/a-successful-git-branching-model), this **master** branch will be of little use for the "physical" developers (including you), as we will see later, while the `develop` and release-* branches will be quite important for you.
 
-The visibility level of the ABINIT projects of the **user_id** developers and of the **trunk** developer is "internal". The `**trunk**/abinit.git` (well, only the **master** branch) is however mirrored on github.
+The visibility level of the ABINIT projects of the `user_id` developers and of the `trunk` developer is "internal". The **`trunk`/abinit.git** (well, only the **master** branch) is however mirrored on github.
 
 ## (Quick start) Cloning from gitlab
 
