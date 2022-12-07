@@ -107,7 +107,7 @@ Init v9.5.0, for further developments, at commit a68a9e13, branched from frozen 
 
 ## ABINITv9.4 planning
 
-** For release/hotfixes/production **
+**For release/hotfixes/production**
 
 [DONE] September 6, 2021 :\\ 
 Merged ABINITv9.4.3 hotfixes in trunk/develop v9.5.4 . No frozen v9.4.3 delivered for production. 
@@ -148,7 +148,7 @@ Merge ABINITv9.3.0 and 9.2.1 contributions, commit ff09d747. Start ABINITv9.3.1,
 Init v9.3.0 for further developments, Branched from frozen ABINITv9.1.6. Init at commit a116c3fa. Modifications must include commit a116c3fa. 
 ## ABINITv9.2 planning
 
-** For release/hotfixes/production **
+**For release/hotfixes/production**
 
 [DONE] November 10, 2020 :  
 Merge ABINITv9.2.2 contributions. Final commit 9b5158b27. Release for production. Likely no ABINITv9.2.3 for bug fixes will be launched, because of the change of reference machines. Only if critical bug fixes are found will a v9.2.3 be delivered.
@@ -193,7 +193,7 @@ v9.1.0, for new developments, branched from frozen ABINITv9.0.0. Init at commit 
 
 ## ABINITv9.0 planning
 
-** For beta-testing of v9 **
+**For beta-testing of v9**
 
 [DONE] May 18, 2020 :  
 Merge ABINITv9.0.4 contribs. Release publicly as beta version. ABINITv9.0.4 is the last one of the v9.0 series. Last commit ec28314c.
