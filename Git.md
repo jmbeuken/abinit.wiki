@@ -7,10 +7,10 @@
 </center>
 <hr noshade="noshade">
 
-```diff
-+ this text is highlighted in green
-- 
-```
+==highlight==
+***bold and italics***
+'monospace'
+^^underline me^^
 
 # Access configuration
 
