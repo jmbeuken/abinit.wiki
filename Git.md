@@ -14,7 +14,7 @@ THIS IS A TEST TO SEE HOW TO SINGLE OUT SOME PART OF STATEMENTS. NONE OF THE USU
 
 ***bold and italics*** Works
 
-'monospace'Does not work
+'monospace' Does not work
 
 ^^underline me^^ Does not work
 
@@ -24,7 +24,7 @@ THIS IS A TEST TO SEE HOW TO SINGLE OUT SOME PART OF STATEMENTS. NONE OF THE USU
 
 **Bold and `emphasize` inside** Works
 
-*Italics and `emphasize` inside * Works
+*Italics and `emphasize` inside* Works
 
 
 # Access configuration
