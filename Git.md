@@ -7,13 +7,24 @@
 </center>
 <hr noshade="noshade">
 
-==highlight==
-***bold and italics***
-'monospace'
-^^underline me^^
-`Emphasized with back ticks`
-`Try to emphasize and **bold** and *italics*`
-**Try to bold and `emphasize`**
+THIS IS A TEST TO SEE HOW TO SINGLE OUT SOME PART OF STATEMENTS. NONE OF THE USUAL WAYS TO GENERATE COLORS WORK WITH GITHUB 
+<span style="color: green"> OR <font color="green"> DO NOT WORK.
+
+==highlight== Does not work
+
+***bold and italics*** Works
+
+'monospace'Does not work
+
+^^underline me^^ Does not work
+
+`Emphasized with back ticks` Works
+
+`Emphasize and **bold** and *italics* inside` Does not work
+
+**Bold and `emphasize` inside** Works
+
+*Italics and `emphasize` inside * Works
 
 
 # Access configuration
