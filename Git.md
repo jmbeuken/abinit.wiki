@@ -8,9 +8,8 @@
 <hr noshade="noshade">
 
 THIS IS A TEST TO SEE HOW TO SINGLE OUT SOME PART OF STATEMENTS. NONE OF THE USUAL WAYS TO GENERATE COLORS WORK WITH GITHUB. 
-</div>
-For example '<span style="color: green"> OR <font color="green">' DO NOT WORK.
-<div>
+For example `<span style="color: green"> OR <font color="green">` DO NOT WORK.
+
 
 ==highlight== Does not work
 
